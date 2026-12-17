@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated research paper."
+title: "AirShot research implementation"
+type: software
+authors:
+  - family-names: "Wang"
+    given-names: "Zihan"
+  - family-names: "Li"
+    given-names: "Bowen"
+  - family-names: "Wang"
+    given-names: "Chen"
+  - family-names: "Scherer"
+    given-names: "Sebastian"
+repository-code: "https://github.com/Z1hanW/AirShot"
+preferred-citation:
+  type: conference-paper
+  title: "AirShot: Efficient Few-Shot Detection for Autonomous Exploration"
+  authors:
+    - family-names: "Wang"
+      given-names: "Zihan"
+    - family-names: "Li"
+      given-names: "Bowen"
+    - family-names: "Wang"
+      given-names: "Chen"
+    - family-names: "Scherer"
+      given-names: "Sebastian"
+  year: 2024
+  url: "https://doi.org/10.1109/IROS58592.2024.10801738"
+  collection-title: "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  doi: "10.1109/IROS58592.2024.10801738"
+  start: 11654
+  end: 11661
